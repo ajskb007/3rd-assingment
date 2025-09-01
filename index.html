@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>assingment3</title>
+</head>
+<body>
+    
+
+<script>
+    let area = 100;
+
+
+let rahim = area / 2;
+let karim = area / 2;
+
+
+console.log("রহিম পাবে: " + rahim + " ক্ষেত্রফল জমি");
+console.log("করিম পাবে: " + karim + " ক্ষেত্রফল জমি");
+
+// 2nd quray
+
+let money = 45000; 
+
+if (money >= 25000) {
+    console.log("Laptop");
+} else if (money >= 10000) {
+    console.log("Cycle");
+} else {
+    console.log("Chocolate");
+}
+// 3rd quray
+let lastDay = 6;   
+
+for (let day = 1; day <= lastDay; day++) {
+    if (day % 3 === 0) {
+        console.log(day + " - medicine");
+    } else {
+        console.log(day + " - rest");
+    }
+}
+// 4th quray
+
+var fileName = "pdfData.jpg";
+
+
+if (fileName.startsWith("#")) {
+    console.log("Store");
+} else if (fileName.endsWith(".pdf")) {
+    console.log("Store");
+} else if (fileName.endsWith(".docx")) {
+    console.log("Store");
+} else {
+    console.log("Delete");
+}
+// 5th quray
+
+var student = { name: "jhankar" , roll: 1014 , department: "cse" };
+
+
+var email = student.name + student.roll + "." + student.department + "@ph.ac.bd";
+console.log(email);
+// 6th quray
+
+var experience = 30;
+var startingSalary = 45000;
+
+
+var currentSalary = startingSalary * Math.pow(1.05, experience);
+console.log(currentSalary.toFixed(2));
+
+
+
+</script>
+
+
+</body>
+</html>
